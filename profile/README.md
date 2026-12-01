@@ -9,7 +9,7 @@
 
 ## What people make with it
 
-| | |
+| Tool | What it does |
 |---|---|
 | [AI Couple Photo Maker](https://createvision.ai/ai-couple-photo?utm_source=github&utm_medium=org-profile&utm_campaign=profile) | Merge two selfies into one natural couple photo |
 | [AI Group Photo Maker](https://createvision.ai/ai-group-photo-mixer?utm_source=github&utm_medium=org-profile&utm_campaign=profile) | Put friends or family who were never in the same place into one photo |
